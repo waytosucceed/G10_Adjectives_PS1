@@ -1,0 +1,189 @@
+{
+  "heading": "G10Adjectives_MCQs",
+  "topics": [
+    {
+      "heading": "Adjectives",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which sentence demonstrates the correct use of an attributive-only adjective?"],
+    "options": [
+      { "text": "The decision was chief" },
+      { "text": "The chief decision was approved" },
+      { "text": "The team was principal" },
+      { "text": "The students were utter" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["In which sentence does the meaning change significantly when the adjective position is altered?"],
+    "options": [
+      { "text": "The old car / The car is old" },
+      { "text": "The heavy burden / The burden is heavy" },
+      { "text": "The late train / The train is late" },
+      { "text": "The red apple / The apple is red" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which sentence contains a present participle adjective that shows something actively causing an effect?"],
+    "options": [
+      { "text": "The satisfied customer left a positive review" },
+      { "text": "The annoying noise disturbed my concentration" },
+      { "text": "The broken elevator caused delays" },
+      { "text": "The interested listeners took notes" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Identify the sentence where a predicative-only adjective is used correctly:"],
+    "options": [
+      { "text": "The alone child cried" },
+      { "text": "The ashamed student apologised" },
+      { "text": "She felt ashamed of her mistake" },
+      { "text": "The afraid dog barked" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which pair of sentences correctly demonstrates the \"cause vs. experience\" distinction?"],
+    "options": [
+      { "text": "The tired teacher / The teacher was tired" },
+      { "text": "The beautiful painting / The painting was beautiful" },
+      { "text": "The surprising news shocked everyone / Everyone was surprised by the news" },
+      { "text": "The talented musician / The musician was talented" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which sentence contains an adjective that can ONLY be used after a linking verb?"],
+    "options": [
+      { "text": "The former president spoke" },
+      { "text": "The child is asleep" },
+      { "text": "The broken glass fell" },
+      { "text": "A mere suggestion was made" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Compare these sentences:<br> <i>\"The test was challenging.\"<br> \"It was a challenging test.\"</i><br> Where does the adjective emphasise WHAT KIND OF test it is?"
+    ],
+    "options": [
+      { "text": "Second sentence only" },
+      { "text": "First sentence only" },
+      { "text": "Both sentences" },
+      { "text": "Neither sentence" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which sentence shows something actively DOING an action?"],
+    "options": [
+      { "text": "The confused student raised her hand" },
+      { "text": "The running water splashed everywhere" },
+      { "text": "The frightened cat hid quickly" },
+      { "text": "The bored audience left early" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Read this scenario:<br><i>\"You want to describe a permanent characteristic of a person, not just how they feel right now.\"</i><br> Which position should you use for the adjective?"
+    ],
+    "options": [
+      { "text": "Predicative position" },
+      { "text": "Attributive position" },
+      { "text": "Either position works equally" },
+      { "text": "Post-modifying position" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which pair correctly shows the difference between CAUSING and EXPERIENCING an effect?"],
+    "options": [
+      { "text": "A) amazing performance / amazed audience" },
+      { "text": "B) tired student / student tired" },
+      { "text": "C) confused teacher / confusing teacher" },
+      { "text": "Both A and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Complete the following sentence using the correct option:<br>After years of scraping against rough stone and metal surfaces, the once-smooth marble statue became deeply __________, losing much of its original polish and fine detail."
+    ],
+    "options": [
+      { "text": "Abraded" },
+      { "text": "Novae" },
+      { "text": "Oxidiser" },
+      { "text": "To give free rein" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Complete the following sentence using the correct option:<br>When the teacher realised the debate was becoming chaotic, she decided it was time to __________ and restore order in the classroom."
+    ],
+    "options": [
+      { "text": "To give free rein" },
+      { "text": "Novae" },
+      { "text": "To rein it in" },
+      { "text": "Oxidiser" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["What is the meaning of the word Novae?"],
+    "options": [
+      { "text": "Chemical agents that cause metals to rust" },
+      { "text": "Stars that suddenly become extremely bright due to explosive reactions" },
+      { "text": "Objects worn down by constant friction" },
+      { "text": "The act of restraining excessive behaviour" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["What does the idiom to give free rein most nearly mean?"],
+    "options": [
+      { "text": "To allow complete freedom of action" },
+      { "text": "To reduce harmful chemical reactions" },
+      { "text": "To wear away a surface gradually" },
+      { "text": "To limit unnecessary behaviour" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Complete the following sentence using the correct option:<br>The laboratory technician warned that even a small amount of __________ could intensify the fire by accelerating the chemical reaction."
+    ],
+    "options": [
+      { "text": "Novae" },
+      { "text": "Abraded" },
+      { "text": "Oxidiser" },
+      { "text": "To give free rein" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+
+    }
+  ]
+}
